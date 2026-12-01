@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="assets/Exodus.png" alt="Exodus app screenshot" width="800">
+  <img src="assets/Exodus.png" alt="Exodus baner" width="800">
 </p>
 
 # Exodus
